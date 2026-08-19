@@ -1,0 +1,7 @@
+[build]
+  publish = "frontend"
+  command = "echo Static site"
+
+[build.environment]
+  NODE_VERSION = "20"
+  SECRETS_SCAN_ENABLED = "false"

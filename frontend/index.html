@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="RESERVE 예약현황판 — 예약접수 한 번으로 DID 키오스크, ESL 명패, 광고 콘텐츠까지 자동 운영하는 스마트 예약 디스플레이 시스템" />
+  <title>RESERVE — 예약현황판 자동화 시스템</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="images/logo-reserve.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="RESERVE 홈">
+        <img class="brand-mark-svg" src="images/logo-reserve.svg" width="40" height="40" alt="" />
+        <span class="brand-text">
+          <strong>RESERVE</strong>
+          <span>예약현황판</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="주요 메뉴">
+        <a href="#problem">현황</a>
+        <a href="#system">시스템</a>
+        <a href="#solutions">구성</a>
+        <a href="#flow">도입</a>
+        <a href="#contact">문의</a>
+      </nav>
+      <a class="btn btn-sm header-cta" href="#contact">상담 요청</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
+      <a href="#problem">현황</a>
+      <a href="#system">시스템</a>
+      <a href="#solutions">구성</a>
+      <a href="#flow">도입</a>
+      <a href="#contact">문의</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero tone-odd" id="top">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <span class="orb orb-a"></span>
+        <span class="orb orb-b"></span>
+        <span class="orb orb-c"></span>
+        <span class="hero-gridlines"></span>
+      </div>
+      <div class="shell hero-grid">
+        <div class="hero-copy" data-hero-in>
+          <p class="eyebrow">BLUECOM · SYSTEM PROPOSAL</p>
+          <h1>예약접수 한 번으로<br /><span class="hero-em">현장 안내가</span><br />자동으로 움직입니다</h1>
+          <p class="hero-lead">전화 예약 정보를 DID 현황판, 룸·테이블 ESL, 광고 콘텐츠까지 한 번에 배포하는 스마트 예약 디스플레이.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">도입 문의</a>
+            <a class="btn btn-ghost" href="#solutions">구성 보기</a>
+          </div>
+        </div>
+        <div class="hero-stage">
+          <div class="hero-slider" data-slider aria-roledescription="carousel" aria-label="예약현황판 현장 이미지">
+            <div class="hero-slider-viewport">
+              <div class="hero-slider-track" data-slider-track>
+                <figure class="hero-slide is-active" data-slide data-caption-tag="ESL" data-caption-label="테이블 예약 명패 자동 표시">
+                  <picture>
+                    <source type="image/webp" srcset="images/scene-table.webp" />
+                    <img src="images/scene-table.jpg" width="1400" height="787" alt="테이블 위 ESL 예약 명패가 표시된 식당 현장" decoding="async" fetchpriority="high" />
+                  </picture>
+                </figure>
+                <figure class="hero-slide" data-slide data-caption-tag="Room" data-caption-label="룸 입구 예약 안내">
+                  <picture>
+                    <source type="image/webp" srcset="images/scene-room.webp" />
+                    <img src="images/scene-room.jpg" width="1400" height="787" alt="룸 입구 벽면 ESL 예약 안내 화면" decoding="async" loading="lazy" />
+                  </picture>
+                </figure>
+                <figure class="hero-slide" data-slide data-caption-tag="PWA" data-caption-label="전화 예약 접수 화면">
+                  <picture>
+                    <source type="image/webp" srcset="images/pwa-intake.webp" />
+                    <img src="images/pwa-intake.jpg" width="1400" height="976" alt="전화 예약 접수 PWA 화면" decoding="async" loading="lazy" />
+                  </picture>
+                </figure>
+                <figure class="hero-slide" data-slide data-caption-tag="CMS" data-caption-label="광고·안내 콘텐츠 편성">
+                  <picture>
+                    <source type="image/webp" srcset="images/cms.webp" />
+                    <img src="images/cms.jpg" width="1400" height="1104" alt="콘텐츠 관리 화면" decoding="async" loading="lazy" />
+                  </picture>
+                </figure>
+              </div>
+            </div>
+            <p class="hero-slide-caption" data-slider-caption aria-live="polite">
+              <span class="slide-tag" data-caption-tag>ESL</span>
+              <span data-caption-label>테이블 예약 명패 자동 표시</span>
+            </p>
+            <div class="hero-slider-ui">
+              <button type="button" class="slider-nav slider-prev" data-slider-prev aria-label="이전 샘플">‹</button>
+              <div class="slider-dots" data-slider-dots role="tablist" aria-label="슬라이드 선택"></div>
+              <button type="button" class="slider-nav slider-next" data-slider-next aria-label="다음 샘플">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <section class="marquee tone-even" aria-label="핵심 가치">
+      <div class="marquee-track">
+        <span>ONE INPUT</span><span aria-hidden="true">·</span>
+        <span>DID 현황판</span><span aria-hidden="true">·</span>
+        <span>룸 · 테이블 ESL</span><span aria-hidden="true">·</span>
+        <span>광고 CMS</span><span aria-hidden="true">·</span>
+        <span>클라우드 운영</span><span aria-hidden="true">·</span>
+        <span>ONE INPUT</span><span aria-hidden="true">·</span>
+        <span>DID 현황판</span><span aria-hidden="true">·</span>
+        <span>룸 · 테이블 ESL</span><span aria-hidden="true">·</span>
+        <span>광고 CMS</span><span aria-hidden="true">·</span>
+        <span>클라우드 운영</span><span aria-hidden="true">·</span>
+      </div>
+    </section>
+
+    <section class="section value-props tone-odd" id="problem">
+      <div class="shell">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Current State</p>
+          <h2>예약 한 건이 표시되기까지<br />같은 정보를 여러 번 다룹니다</h2>
+          <p class="section-lead">전화 확인, 노트 수기, PPT 편집, 이미지 변환, 수동 전송. 변경·취소가 생길 때마다 같은 작업을 반복합니다.</p>
+        </header>
+        <div class="problem-grid">
+          <article class="problem-card" data-reveal>
+            <p class="eyebrow">Before</p>
+            <h3>5단계 반복 작업</h3>
+            <ol class="problem-steps">
+              <li><b>01</b><span>전화 예약 · 통화 중 정보 확인</span></li>
+              <li><b>02</b><span>노트 수기 · 예약내용 기록</span></li>
+              <li><b>03</b><span>PPT 재입력 · 당일 현황 편집</span></li>
+              <li><b>04</b><span>이미지 변환 · DID용 파일 생성</span></li>
+              <li><b>05</b><span>수동 전송 · 현황판 업데이트</span></li>
+            </ol>
+          </article>
+          <article class="problem-card" data-reveal>
+            <p class="eyebrow">Pain</p>
+            <h3>현행 방식의 핵심 문제</h3>
+            <ul class="problem-issues">
+              <li>
+                <strong>중복 입력</strong>
+                <p>노트와 PPT, POS에 동일 정보를 반복 기입합니다.</p>
+              </li>
+              <li>
+                <strong>반영 지연</strong>
+                <p>변경·취소 시 이미지 재생성과 재전송이 필요합니다.</p>
+              </li>
+              <li>
+                <strong>오류 위험</strong>
+                <p>누락·오타·버전 불일치가 현장 안내로 이어집니다.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section solutions tone-even" id="system">
+      <div class="shell">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">One Source</p>
+          <h2>예약정보는 한 번만 입력하고<br />필요한 화면으로 자동 배포합니다</h2>
+          <p class="section-lead">접수·변경·취소를 한 곳에서 관리하면 DID와 ESL이 같은 정보를 공유합니다. 입력은 한 번, 표시 대상은 시스템이 자동 판단합니다.</p>
+        </header>
+        <div class="arch-grid">
+          <article class="arch-card" data-reveal>
+            <span class="sol-index">01</span>
+            <h3>예약접수 PWA</h3>
+            <p>전화 중에도 날짜·시간·예약명·인원·위치를 빠르게 등록합니다.</p>
+          </article>
+          <article class="arch-card" data-reveal>
+            <span class="sol-index">02</span>
+            <h3>Display PWA</h3>
+            <p>당일 예약만 시간순으로 키오스크에 자동 노출합니다.</p>
+          </article>
+          <article class="arch-card" data-reveal>
+            <span class="sol-index">03</span>
+            <h3>ESL 연동</h3>
+            <p>배정된 룸·테이블 명패에만 해당 예약정보를 전송합니다.</p>
+          </article>
+          <article class="arch-card" data-reveal>
+            <span class="sol-index">04</span>
+            <h3>광고 CMS</h3>
+            <p>예약 화면과 프로모션 콘텐츠를 운영정책에 맞게 편성합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section value-props tone-odd" id="value">
+      <div class="shell">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Expected Value</p>
+          <h2>반복 작업을 없애고<br />현장 안내의 속도와 정확도를 높입니다</h2>
+        </header>
+        <div class="metrics">
+          <article class="metric" data-reveal>
+            <b>WORKFLOW</b>
+            <p>5단계 작업을 1회 접수로 통합합니다.</p>
+          </article>
+          <article class="metric" data-reveal>
+            <b>SPEED</b>
+            <p>변경·취소가 DID와 ESL에 즉시 반영됩니다.</p>
+          </article>
+          <article class="metric" data-reveal>
+            <b>QUALITY</b>
+            <p>파일과 화면 사이 오타·구버전 위험을 줄입니다.</p>
+          </article>
+          <article class="metric" data-reveal>
+            <b>EXPERIENCE</b>
+            <p>고객이 당일 현황과 배정 위치를 명확히 확인합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section solutions tone-even" id="solutions">
+      <div class="shell">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Solutions</p>
+          <h2>접수부터 현장 표시까지<br />하나의 자동 흐름</h2>
+          <p class="section-lead">예약접수 PWA, 당일 DID 현황판, 룸/테이블 ESL, 콘텐츠 관리를 클라우드에서 함께 운영합니다.</p>
+        </header>
+
+        <div class="solution-list">
+          <article class="solution" data-reveal>
+            <div class="solution-visual solution-visual--photo">
+              <picture>
+                <source type="image/webp" srcset="images/pwa-intake.webp" />
+                <img src="images/pwa-intake.jpg" width="1400" height="976" alt="전화 예약 접수 PWA" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="solution-copy">
+              <span class="sol-index">01</span>
+              <h3>예약접수 PWA</h3>
+              <p>전화 응대 중에도 브라우저에서 빠르게 접수합니다. 별도 앱 설치 없이 모바일·PC에서 동일하게 사용합니다.</p>
+              <ul>
+                <li>날짜·시간·예약명·인원·배정 위치 표준화</li>
+                <li>변경·취소 시 모든 화면에 즉시 반영</li>
+                <li>관리자·접수자 권한 분리</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="solution solution--flip" data-reveal>
+            <div class="solution-visual solution-visual--photo solution-visual--portrait">
+              <picture>
+                <source type="image/webp" srcset="images/did-board.webp" />
+                <img src="images/did-board.jpg" width="442" height="756" alt="DID 키오스크 오늘의 예약 현황판" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="solution-copy">
+              <span class="sol-index">02</span>
+              <h3>DID 키오스크 · 오늘의 예약</h3>
+              <p>예약 당일, 고객이 필요한 정보만 크고 명확하게 보여줍니다. PPT 편집과 이미지 전송 작업이 필요 없습니다.</p>
+              <ul>
+                <li>당일 예약 자동 필터링 · 시간순 정렬</li>
+                <li>변경·취소 즉시 최신화</li>
+                <li>매장 테마 맞춤 · 프린터 출력 지원</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="solution" data-reveal>
+            <div class="solution-visual solution-visual--photo">
+              <picture>
+                <source type="image/webp" srcset="images/esl-nameplate.webp" />
+                <img src="images/esl-nameplate.jpg" width="1022" height="681" alt="룸·테이블 ESL 예약 명패" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="solution-copy">
+              <span class="sol-index">03</span>
+              <h3>룸 · 테이블 ESL 명패</h3>
+              <p>예약정보와 룸·테이블 번호를 연결해 해당 ESL에만 개별 정보를 전송합니다. 종이 명패를 교체하지 않습니다.</p>
+              <ul>
+                <li>위치 매핑 규칙에 따라 해당 장치만 갱신</li>
+                <li>종료 후 다음 예약정보로 자동 전환</li>
+                <li>배터리 교체식 · 무선통신 · 장기 수명</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="solution solution--flip" data-reveal>
+            <div class="solution-visual solution-visual--photo">
+              <picture>
+                <source type="image/webp" srcset="images/cms.webp" />
+                <img src="images/cms.jpg" width="1400" height="1104" alt="콘텐츠 관리 CMS 화면" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="solution-copy">
+              <span class="sol-index">04</span>
+              <h3>콘텐츠 관리 · 광고 채널</h3>
+              <p>예약현황판은 안내 화면이자 고객 맞춤형 광고 채널입니다. 원하는 콘텐츠를 원하는 화면에 자동 편성합니다.</p>
+              <ul>
+                <li>이미지·영상·프로모션 소재 업로드</li>
+                <li>화면·위치·기간·시간대별 송출 조건</li>
+                <li>예약 화면과 광고를 하나의 운영 화면에서 관리</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scenes tone-odd" id="scenes">
+      <div class="shell">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Scenes</p>
+          <h2>정보가 필요한 바로 그 자리</h2>
+          <p class="section-lead">입구 현황판, 룸 명패, 테이블 표시, 광고 키오스크까지 한 예약 데이터로 연결합니다.</p>
+        </header>
+        <div class="scene-rail" data-reveal>
+          <figure class="scene">
+            <div class="scene-art scene-art--photo">
+              <span class="scene-tag">DID</span>
+              <picture>
+                <source type="image/webp" srcset="images/did-promo.webp" />
+                <img src="images/did-promo.jpg" width="647" height="1319" alt="DID 키오스크 추천 메뉴·선물세트 화면" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <figcaption>
+              <h3>DID</h3>
+              <p>당일 예약 현황과 프로모션을 키오스크에 자동 송출</p>
+            </figcaption>
+          </figure>
+          <figure class="scene">
+            <div class="scene-art scene-art--photo">
+              <span class="scene-tag">Room</span>
+              <picture>
+                <source type="image/webp" srcset="images/scene-room.webp" />
+                <img src="images/scene-room.jpg" width="1400" height="787" alt="룸 입구 ESL" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <figcaption>
+              <h3>ROOM ESL</h3>
+              <p>룸 입구에서 예약명·시간·인원을 바로 확인</p>
+            </figcaption>
+          </figure>
+          <figure class="scene">
+            <div class="scene-art scene-art--photo">
+              <span class="scene-tag">Table</span>
+              <picture>
+                <source type="image/webp" srcset="images/scene-table.webp" />
+                <img src="images/scene-table.jpg" width="1400" height="787" alt="테이블 ESL" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <figcaption>
+              <h3>TABLE ESL</h3>
+              <p>테이블 위에서 본인 예약정보를 한 번 더 안내</p>
+            </figcaption>
+          </figure>
+          <figure class="scene">
+            <div class="scene-art scene-art--photo">
+              <span class="scene-tag">Cloud</span>
+              <picture>
+                <source type="image/webp" srcset="images/cloud.webp" />
+                <img src="images/cloud.jpg" width="700" height="432" alt="클라우드 통합 운영 플랫폼" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <figcaption>
+              <h3>CLOUD</h3>
+              <p>현장 서버 없이 예약·표시·콘텐츠를 중앙 운영</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section flow tone-even" id="flow">
+      <div class="shell flow-grid">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Implementation</p>
+          <h2>작게 검증하고<br />운영 안정화 후 확대합니다</h2>
+          <p class="section-lead">현장 운영 시나리오와 보유 DID·ESL 사양을 기준으로 상세 설계를 확정합니다.</p>
+          <ul class="check-list">
+            <li>예약 필수항목과 공개 범위</li>
+            <li>DID 해상도·설치 대수·네트워크</li>
+            <li>ESL 제조사/API 및 장치 매핑 기준</li>
+            <li>운영 권한·개인정보 보관 정책</li>
+          </ul>
+        </header>
+        <ol class="flow-steps" data-reveal>
+          <li>
+            <span class="step-num">01</span>
+            <h3>요구사항 확정</h3>
+            <p>예약항목 · 화면 · 장치 · 권한</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3>PWA 구축</h3>
+            <p>접수 · 관리 · Display 기능 구현</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3>연동 검증</h3>
+            <p>DID/ESL 매핑과 장애 대응 시험</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3>현장 적용</h3>
+            <p>교육 · 안정화 · 운영지표 확인</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact tone-odd" id="contact">
+      <div class="contact-shell">
+        <div class="shell contact-grid">
+          <div class="contact-intro" data-reveal>
+            <p class="eyebrow">Contact</p>
+            <h2>예약 운영의 자동화,<br />블루컴이 함께하겠습니다</h2>
+            <p class="section-lead">현장 운영 환경과 보유 장비를 확인한 후 가장 적합한 구축 범위를 제안드립니다.</p>
+            <ul class="contact-points">
+              <li>예약접수 PWA · DID 현황판</li>
+              <li>룸 · 테이블 ESL 명패</li>
+              <li>광고 콘텐츠 편성 CMS</li>
+            </ul>
+            <div class="contact-info">
+              <p class="contact-info-name">블루컴 BLUECOM</p>
+              <ul class="contact-info-list">
+                <li>
+                  <span>영업담당 · 권혁균</span>
+                  <a class="tel-link" href="tel:01033539119">010-3353-9119</a>
+                </li>
+                <li>
+                  <span>메일</span>
+                  <a href="mailto:hgkwon@bluecs.co.kr">hgkwon@bluecs.co.kr</a>
+                </li>
+                <li>
+                  <span>홈페이지</span>
+                  <a href="https://bluecs.co.kr" target="_blank" rel="noopener">bluecs.co.kr</a>
+                </li>
+                <li>
+                  <span>주소</span>
+                  <address>부산시 북구 낙동대로 1570번길 3, 2층</address>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="contact-form" id="inquiry-form" novalidate data-reveal>
+            <div class="field-row">
+              <label class="field">
+                <span>이름 *</span>
+                <input name="name" type="text" required autocomplete="name" placeholder="홍길동" />
+              </label>
+              <label class="field">
+                <span>회사 / 매장</span>
+                <input name="company" type="text" autocomplete="organization" placeholder="○○식당 / ○○호텔" />
+              </label>
+            </div>
+            <div class="field-row">
+              <label class="field">
+                <span>이메일 *</span>
+                <input name="email" type="email" required autocomplete="email" placeholder="you@company.com" />
+              </label>
+              <label class="field">
+                <span>연락처</span>
+                <input name="phone" type="tel" autocomplete="tel" placeholder="010-0000-0000" />
+              </label>
+            </div>
+            <label class="field">
+              <span>관심 분야 *</span>
+              <select name="category" required>
+                <option value="" disabled selected>선택해 주세요</option>
+                <option value="pwa">예약접수 PWA</option>
+                <option value="did">DID 현황판</option>
+                <option value="esl">룸 · 테이블 ESL</option>
+                <option value="cms">콘텐츠 · 광고 CMS</option>
+                <option value="full">통합 구축</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>문의 내용 *</span>
+              <textarea name="message" rows="5" required placeholder="보유 DID·ESL 대수, 룸/테이블 수, 희망 일정 등을 적어 주세요."></textarea>
+            </label>
+            <button class="btn btn-primary btn-block" type="submit" data-submit>
+              문의 보내기
+            </button>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <img class="brand-mark-svg" src="images/logo-reserve.svg" width="40" height="40" alt="" />
+        <div>
+          <strong>RESERVE</strong>
+          <p>스마트 예약 디스플레이 · 예약현황판</p>
+        </div>
+      </div>
+      <p class="footer-note">© <span data-year></span> BLUECOM</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
