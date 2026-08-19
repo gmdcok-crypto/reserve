@@ -11,10 +11,10 @@ npx --yes serve -l 5500
 
 브라우저: http://localhost:5500
 
-## 구성
+## 배포
 
-- `frontend/` 정적 사이트 (Netlify publish directory)
-- 제안서 화면을 기준으로 한 제품 소개 페이지
+- 프론트: Netlify → https://reserve.bluecs.co.kr
+- GitHub `main` 푸시 시 `frontend/`가 자동 배포됩니다
 - 문의 폼은 API가 없으면 메일 앱으로 연결됩니다
 
 ## GitHub
